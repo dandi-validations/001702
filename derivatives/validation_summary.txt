@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 656
+By severity:
+  INFO: 656
+By validator:
+  dandi: 656
+By standard:
+  DANDI-LAYOUT: 656
